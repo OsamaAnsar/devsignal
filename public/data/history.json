@@ -3694,5 +3694,53 @@
         "items": 21
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "total": 137,
+    "trends": [
+      {
+        "name": "Language models",
+        "momentum": 60,
+        "sources": 6,
+        "items": 17
+      },
+      {
+        "name": "AI agents",
+        "momentum": 59,
+        "sources": 6,
+        "items": 56
+      },
+      {
+        "name": "Cloud infrastructure",
+        "momentum": 51,
+        "sources": 5,
+        "items": 8
+      },
+      {
+        "name": "JavaScript",
+        "momentum": 35,
+        "sources": 3,
+        "items": 21
+      },
+      {
+        "name": "Developer tooling",
+        "momentum": 35,
+        "sources": 4,
+        "items": 9
+      },
+      {
+        "name": "TypeScript",
+        "momentum": 25,
+        "sources": 2,
+        "items": 5
+      },
+      {
+        "name": "React ecosystem",
+        "momentum": 25,
+        "sources": 3,
+        "items": 7
+      }
+    ]
   }
 ]
