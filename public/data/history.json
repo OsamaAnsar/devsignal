@@ -1,53 +1,5 @@
 [
   {
-    "date": "2026-09-03",
-    "total": 144,
-    "trends": [
-      {
-        "name": "Language models",
-        "momentum": 64,
-        "sources": 7,
-        "items": 24
-      },
-      {
-        "name": "AI agents",
-        "momentum": 63,
-        "sources": 7,
-        "items": 64
-      },
-      {
-        "name": "Security",
-        "momentum": 49,
-        "sources": 2,
-        "items": 3
-      },
-      {
-        "name": "JavaScript",
-        "momentum": 42,
-        "sources": 2,
-        "items": 19
-      },
-      {
-        "name": "Developer tooling",
-        "momentum": 36,
-        "sources": 3,
-        "items": 6
-      },
-      {
-        "name": "Cloud infrastructure",
-        "momentum": 35,
-        "sources": 2,
-        "items": 3
-      },
-      {
-        "name": "Open source",
-        "momentum": 34,
-        "sources": 3,
-        "items": 5
-      }
-    ]
-  },
-  {
     "date": "2026-09-04",
     "total": 144,
     "trends": [
@@ -4316,6 +4268,54 @@
         "momentum": 33,
         "sources": 2,
         "items": 3
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "total": 142,
+    "trends": [
+      {
+        "name": "Security",
+        "momentum": 65,
+        "sources": 4,
+        "items": 5
+      },
+      {
+        "name": "Language models",
+        "momentum": 63,
+        "sources": 5,
+        "items": 16
+      },
+      {
+        "name": "AI agents",
+        "momentum": 62,
+        "sources": 7,
+        "items": 60
+      },
+      {
+        "name": "Open source",
+        "momentum": 53,
+        "sources": 4,
+        "items": 5
+      },
+      {
+        "name": "Developer tooling",
+        "momentum": 47,
+        "sources": 5,
+        "items": 16
+      },
+      {
+        "name": "React ecosystem",
+        "momentum": 46,
+        "sources": 5,
+        "items": 13
+      },
+      {
+        "name": "Cloud infrastructure",
+        "momentum": 46,
+        "sources": 3,
+        "items": 5
       }
     ]
   }
